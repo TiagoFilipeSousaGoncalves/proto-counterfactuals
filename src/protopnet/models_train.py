@@ -159,7 +159,7 @@ if __name__ == "__main__":
     timestamp = args.timestamp if args.timestamp else datetime.datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 
     for fold in args.folds:
-        results_dir = os.path.join(OUTPUT_DIR, DATASET.lower(), "baseline", BASE_ARCHITECTURE.lower(), timestamp, f"fold_{fold}")
+        results_dir = os.path.join(OUTPUT_DIR, DATASET.lower(), "protopnet", BASE_ARCHITECTURE.lower(), timestamp, f"fold_{fold}")
         os.makedirs(results_dir, exist_ok=True)
 
         # Save training parameters
