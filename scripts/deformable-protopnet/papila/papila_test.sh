@@ -34,7 +34,7 @@ python src/deformable-protopnet/models_test.py \
  --last_layer_fixed \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/papila/deformable-protopnet/resnet34/FILL_IN'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/papila/deformable-protopnet/resnet34/2026-11-10_04-03-02'
 
 echo "PAPILA | Deformable ProtoPNet | VGG16"
 python src/deformable-protopnet/models_test.py \

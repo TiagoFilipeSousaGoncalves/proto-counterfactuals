@@ -18,7 +18,7 @@ python src/protopnet/models_test.py \
  --batchsize 16 \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/ph2/protopnet/densenet121/FILL_IN'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/ph2/protopnet/densenet121/2026-11-09_01-31-40'
 
 echo "PH2 | ProtoPNet | ResNet34"
 python src/protopnet/models_test.py \
@@ -28,7 +28,7 @@ python src/protopnet/models_test.py \
  --batchsize 16 \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/ph2/protopnet/resnet34/FILL_IN'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/ph2/protopnet/resnet34/2026-11-09_03-12-10'
 
 echo "PH2 | ProtoPNet | VGG16"
 python src/protopnet/models_test.py \
@@ -38,6 +38,6 @@ python src/protopnet/models_test.py \
  --batchsize 16 \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/ph2/protopnet/vgg16/FILL_IN'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/ph2/protopnet/vgg16/2026-11-09_03-45-45'
 
 echo "PH2 | Finished | Testing"

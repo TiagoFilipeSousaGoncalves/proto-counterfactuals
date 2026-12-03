@@ -20,7 +20,7 @@ python src/baseline/models_test.py \
  --gpu_id 0 \
  --folds 0 1 2 3 4 \
  --output_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results' \
- --timestamp '2026-02-08_14-22-26'
+ --timestamp '2026-11-08_22-53-23'
 
 echo "CUB2002011 | Baseline | ResNet34"
 python src/baseline/models_test.py \
@@ -32,7 +32,7 @@ python src/baseline/models_test.py \
  --gpu_id 0 \
  --folds 0 1 2 3 4 \
  --output_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results' \
- --timestamp '2026-02-11_10-51-44'
+ --timestamp '2026-11-08_23-20-01'
 
 echo "CUB2002011 | Baseline | VGG16"
 python src/baseline/models_test.py \
@@ -44,6 +44,6 @@ python src/baseline/models_test.py \
  --gpu_id 0 \
  --folds 0 1 2 3 4 \
  --output_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results' \
- --timestamp '2026-02-12_16-23-13'
+ --timestamp '2026-11-09_00-04-47'
 
 echo "CUB2002011 | Finished | Testing"

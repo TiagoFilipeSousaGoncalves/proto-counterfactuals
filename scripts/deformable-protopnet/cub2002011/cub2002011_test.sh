@@ -21,7 +21,7 @@ python src/deformable-protopnet/models_test.py \
  --last_layer_fixed \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/cub2002011/deformable-protopnet/densenet121/2026-06-09_11-24-14'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/cub2002011/deformable-protopnet/densenet121/2026-11-10_23-01-16'
 
 echo "CUB2002011 | Deformable ProtoPNet | ResNet34"
 python src/deformable-protopnet/models_test.py \
@@ -34,7 +34,7 @@ python src/deformable-protopnet/models_test.py \
  --last_layer_fixed \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/cub2002011/deformable-protopnet/resnet34/2026-06-02_02-09-33'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/cub2002011/deformable-protopnet/resnet34/2026-11-10_23-04-16'
 
 echo "CUB2002011 | Deformable ProtoPNet | VGG16"
 python src/deformable-protopnet/models_test.py \
@@ -47,6 +47,6 @@ python src/deformable-protopnet/models_test.py \
  --last_layer_fixed \
  --num_workers 0 \
  --gpu_id 0 \
- --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/cub2002011/deformable-protopnet/vgg16/2026-05-31_08-21-06'
+ --results_dir '/users5/cpca082112025/shared/experiments/tgoncalves/proto-counterfactuals/results/cub2002011/deformable-protopnet/vgg16/2026-11-10_23-14-40'
 
 echo "CUB2002011 | Finished | Testing"
