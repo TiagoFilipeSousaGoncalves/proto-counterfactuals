@@ -3,6 +3,7 @@
 #SBATCH --qos=gpu082112025
 #SBATCH --mem=12288M
 #SBATCH --time=2-00:00:00
+#SBATCH --constraint="v100s|a100"
 #SBATCH --job-name=cub_v16_r                 # Job name
 #SBATCH -o cub_v16_r.out                     # STDOUT
 #SBATCH -e cub_v16_r.err                     # STDERR
